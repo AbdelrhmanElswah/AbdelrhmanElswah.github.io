@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Abdelrhman Elswah">
   <title>Abdelrhman Elswah</title>
   <rect width="64" height="64" rx="13" fill="#0E1B2E"/>
-  <path fill="#E39A2E" fill-rule="evenodd" d="M5 52 L14 12 H20 L29 52 Z M13.6 45 L17 21 L20.4 45 Z"/>
-  <path fill="#E39A2E" d="M35 12 H59 V19 H42 V30 H53 V37 H42 V45 H59 V52 H35 Z"/>
+  <path fill="#E39A2E" fill-rule="evenodd" d="M4,55 L14,9 L20,9 L30,55 Z M13.8,36 L17,15 L20.2,36 Z M12.2,44 L21.8,44 L24.4,55 L9.6,55 Z"/>
+  <path fill="#E39A2E" d="M36 9 H60 V16 H43 V28 H54 V35 H43 V48 H60 V55 H36 Z"/>
 </svg>
